@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Web Belajar Teori Kepribadian Modul 6-14</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f4f7fb;
+      color: #222;
+    }
+
+    header {
+      background: #1e3a8a;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      background: #dbeafe;
+      padding: 10px;
+      gap: 8px;
+    }
+
+    nav button {
+      border: none;
+      background: #2563eb;
+      color: white;
+      padding: 10px 14px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    nav button:hover {
+      background: #1d4ed8;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 20px auto;
+      padding: 0 16px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 12px;
+      padding: 20px;
+      margin-bottom: 20px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    }
+
+    h2, h3 {
+      color: #1e3a8a;
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    .question {
+      margin-bottom: 20px;
+      padding: 15px;
+      border: 1px solid #dbeafe;
+      border-radius: 10px;
+      background: #f8fbff;
+    }
+
+    .question p {
+      font-weight: bold;
+    }
+
+    .result {
+      margin-top: 8px;
+      padding: 8px;
+      border-radius: 6px;
+      font-size: 14px;
+    }
+
+    .correct {
+      background: #dcfce7;
+      color: #166534;
+    }
+
+    .wrong {
+      background: #fee2e2;
+      color: #991b1b;
+    }
+
+    .score-box {
+      position: sticky;
+      bottom: 0;
+      background: #1e3a8a;
+      color: white;
+      padding: 15px;
+      text-align: center;
+      font-size: 18px;
+      margin-top: 20px;
+      border-radius: 10px 10px 0 0;
+    }
+
+    .btn-action {
+      background: #16a34a;
+      color: white;
+      padding: 12px 20px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+      margin-right: 10px;
+    }
+
+    .btn-reset {
+      background: #dc2626;
+      color: white;
+      padding: 12px 20px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    .tag {
+      display: inline-block;
+      background: #e0e7ff;
+      color: #3730a3;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 13px;
+      margin: 4px 4px 8px 0;
+    }
+
+    ul li {
+      margin-bottom: 8px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Web Belajar Teori Kepribadian Modul 6-14</h1>
+  <p>Ringkasan materi dan latihan soal pilihan ganda</p>
+</header>
+
+<nav>
+  <button onclick="showSection('home')">Beranda</button>
+  <button onclick="showSection('modul6')">Modul 6 - Adler</button>
+  <button onclick="showSection('modul9')">Modul 9 - Horney</button>
+  <button onclick="showSection('modul11')">Modul 11 - Sullivan</button>
+  <button onclick="showSection('modul13')">Modul 13 - Erikson</button>
+  <button onclick="showSection('modul14')">Modul 14 - Attachment</button>
+  <button onclick="showSection('quiz')">Latihan 50 Soal</button>
+</nav>
+
+<div class="container">
+
+  <section id="home" class="card">
+    <h2>Beranda</h2>
+    <p>Web ini dirancang untuk membantu memahami materi <b>Modul 6 sampai Modul 14</b> pada mata kuliah <b>Teori Kepribadian I</b>.</p>
+    <div class="tag">Alfred Adler</div>
+    <div class="tag">Karen Horney</div>
+    <div class="tag">Harry Stack Sullivan</div>
+    <div class="tag">Erik H. Erikson</div>
+    <div class="tag">John Bowlby & Mary Ainsworth</div>
+
+    <h3>Isi Web</h3>
+    <ul>
+      <li><b>Ringkasan konsep inti</b> tiap modul agar mudah dipahami.</li>
+      <li><b>Perbandingan antar tokoh</b> secara singkat.</li>
+      <li><b>Latihan 50 soal pilihan ganda</b> dengan skor otomatis.</li>
+    </ul>
+
+    <h3>Cara Menggunakan</h3>
+    <ul>
+      <li>Buka tab modul untuk membaca ringkasan.</li>
+      <li>Masuk ke menu <b>Latihan 50 Soal</b>.</li>
+      <li>Pilih jawaban, lalu klik <b>Cek Jawaban</b>.</li>
+      <li>Lihat skor dan pembahasan singkat.</li>
+    </ul>
+  </section>
+
+  <section id="modul6" class="card hidden">
+    <h2>Modul 6 - Alfred Adler</h2>
+    <h3>Konsep Kunci</h3>
+    <ul>
+      <li><b>Psikologi individual</b>: manusia dipahami sebagai kesatuan utuh, bukan kumpulan bagian terpisah.</li>
+      <li><b>Striving for superiority / perfection</b>: manusia terdorong untuk berkembang, mengatasi kekurangan, dan menuju kesempurnaan.</li>
+      <li><b>Inferiority feelings</b>: rasa rendah diri adalah pengalaman universal dan dapat mendorong perkembangan.</li>
+      <li><b>Inferiority complex</b>: ketika rasa rendah diri terlalu kuat dan menghambat perkembangan.</li>
+      <li><b>Superiority complex</b>: kompensasi berlebihan dengan berpura-pura superior.</li>
+      <li><b>Style of life</b>: pola hidup unik setiap individu dalam menghadapi masalah dan relasi sosial.</li>
+      <li><b>Social interest</b>: kepedulian terhadap orang lain dan kontribusi sosial; tanda kesehatan mental.</li>
+      <li><b>Creative power of the self</b>: individu aktif membentuk kepribadian dan gaya hidupnya sendiri.</li>
+      <li><b>Teleologi</b>: perilaku dipengaruhi tujuan masa depan, bukan hanya masa lalu.</li>
+      <li><b>Birth order</b>: urutan kelahiran memengaruhi perkembangan kepribadian.</li>
+    </ul>
+
+    <h3>Perbedaan Adler dan Freud</h3>
+    <ul>
+      <li><b>Freud</b> menekankan dorongan biologis, terutama seksual, dan pengalaman masa lalu.</li>
+      <li><b>Adler</b> menekankan tujuan hidup, rasa inferior, kompensasi, dan kepedulian sosial.</li>
+      <li><b>Freud</b> lebih deterministik.</li>
+      <li><b>Adler</b> lebih optimis dan memberi ruang pada pilihan pribadi.</li>
+    </ul>
+  </section>
+
+  <section id="modul9" class="card hidden">
+    <h2>Modul 9 - Karen Horney</h2>
+    <h3>Konsep Kunci</h3>
+    <ul>
+      <li><b>Basic anxiety</b>: perasaan terisolasi dan tidak berdaya di dunia yang berpotensi bermusuhan.</li>
+      <li><b>Basic hostility</b>: kemarahan dasar akibat relasi awal yang buruk.</li>
+      <li><b>Pengaruh sosial budaya</b>: lebih penting daripada faktor biologis.</li>
+      <li><b>10 kebutuhan neurotik</b>: strategi kompulsif untuk mengurangi kecemasan dasar.</li>
+      <li><b>Tiga tren neurotik</b>:
+        <ul>
+          <li>Bergerak menuju orang lain</li>
+          <li>Bergerak melawan orang lain</li>
+          <li>Bergerak menjauhi orang lain</li>
+        </ul>
+      </li>
+      <li><b>Konflik intrapsikis</b>: pertentangan antara diri nyata, diri ideal, dan diri rendah.</li>
+      <li><b>Self idealization</b>: membentuk citra diri sempurna yang tidak realistis.</li>
+      <li><b>Self-hatred</b>: kebencian terhadap diri yang sebenarnya.</li>
+    </ul>
+
+    <h3>Pokok Pemikiran</h3>
+    <p>Horney menolak pandangan Freud yang terlalu biologis. Ia menilai banyak masalah kepribadian berasal dari relasi interpersonal, terutama kurangnya rasa aman di masa kecil.</p>
+  </section>
+
+  <section id="modul11" class="card hidden">
+    <h2>Modul 11 - Harry Stack Sullivan</h2>
+    <h3>Konsep Kunci</h3>
+    <ul>
+      <li><b>Kepribadian</b> adalah pola situasi interpersonal yang relatif menetap.</li>
+      <li><b>Dinamisme</b>: pola perilaku khas yang berulang.</li>
+      <li><b>Personifikasi</b>: gambaran tentang diri dan orang lain berdasarkan pengalaman.</li>
+      <li><b>Good-me</b>, <b>Bad-me</b>, <b>Not-me</b>.</li>
+      <li><b>Self-system</b>: sistem pertahanan untuk mengurangi kecemasan.</li>
+      <li><b>Security operations</b>: misalnya disosiasi, inatensi selektif, apati.</li>
+      <li><b>Proses kognitif</b>:
+        <ul>
+          <li>Prototaksis</li>
+          <li>Parataksis</li>
+          <li>Sintaksis</li>
+        </ul>
+      </li>
+      <li><b>Kecemasan</b> sebagai pengaruh besar sepanjang hidup.</li>
+      <li><b>Perkembangan kepribadian</b> berlangsung melalui tahap interpersonal.</li>
+    </ul>
+
+    <h3>Inti Pandangan Sullivan</h3>
+    <p>Sullivan menekankan bahwa manusia pada dasarnya makhluk sosial. Gangguan mental terutama dipahami sebagai hasil gangguan hubungan interpersonal.</p>
+  </section>
+
+  <section id="modul13" class="card hidden">
+    <h2>Modul 13 - Erik H. Erikson</h2>
+    <h3>Konsep Kunci</h3>
+    <ul>
+      <li><b>Post-Freudian theory</b>: memperluas teori Freud hingga seluruh rentang kehidupan.</li>
+      <li><b>Prinsip epigenetik</b>: perkembangan berlangsung bertahap, teratur, dan saling membangun.</li>
+      <li><b>Ego</b> adalah kekuatan positif yang membentuk identitas.</li>
+      <li><b>Krisis psikososial</b>: konflik utama di setiap tahap perkembangan.</li>
+      <li><b>8 tahap perkembangan psikososial</b>:
+        <ol>
+          <li>Trust vs Mistrust</li>
+          <li>Autonomy vs Shame and Doubt</li>
+          <li>Initiative vs Guilt</li>
+          <li>Industry vs Inferiority</li>
+          <li>Identity vs Role
